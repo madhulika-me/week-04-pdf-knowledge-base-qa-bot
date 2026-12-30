@@ -1,0 +1,12 @@
+test_name,result,details
+Four TXT documents,PASS,Found exactly four TXT documents
+PDF exists,PASS,Fictional PDF file exists
+PDF contains two pages,PASS,Extracted page count: 2
+PDF page 1 text extraction,PASS,Expected heading found on page 1
+PDF page 2 text extraction,PASS,Expected heading found on page 2
+Manifest required fields,PASS,Five records with five required fields
+100-word input,PASS,Input has 100 tokens
+40-word windows and 10-word overlap,PASS,"Window lengths: 40, 40, 40, 10"
+Chunk offsets,PASS,"Zero-based offsets: 0, 30, 60, 90"
+Invalid overlap rejected,PASS,ValueError raised for overlap equal to window
+Empty query policy,PASS,Whitespace/empty input recognized as empty

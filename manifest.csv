@@ -1,0 +1,6 @@
+filename,source_id,publication_date,allowed_audience,extraction_status
+library_membership.txt,LIB-001,2026-01-10,Students and staff,success
+library_hours.txt,LIB-002,2026-01-12,Students and staff,success
+exam_rules.txt,EXAM-001,2026-02-01,Students,success
+leave_policy.txt,HANDBOOK-LEAVE-004,2026-03-15,Students and class advisers,success
+fictional_library_exam_handbook.pdf,PDF-HB-001,2026-03-20,Students and staff,success: 2 pages extracted
